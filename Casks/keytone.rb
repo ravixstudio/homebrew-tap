@@ -1,6 +1,6 @@
 cask "keytone" do
-  version "0.2.3"
-  sha256 "83c07cc719f1c1ee0274701beca706bf87f8f6b564d932c1fbba298493bbb1d7"
+  version "0.3.0"
+  sha256 "a6d8727c5f18fb2c917d0f3015267c18ea0b9fcbbd1fa069d0a6551e9e77c514"
 
   url "https://keytone.ravixstudio.com/KeyTone-#{version}.dmg"
   name "KeyTone"
